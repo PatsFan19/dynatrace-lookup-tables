@@ -1,0 +1,11 @@
+hostname,datacenter,region,os_type,host_group,cost_center
+web-host-01,dc-east,us-east-1,linux,web-servers,CC-1001
+web-host-02,dc-east,us-east-1,linux,web-servers,CC-1001
+app-host-01,dc-west,us-west-2,linux,app-servers,CC-1002
+app-host-02,dc-west,us-west-2,linux,app-servers,CC-1002
+db-host-01,dc-east,us-east-1,linux,database-servers,CC-1003
+db-host-02,dc-west,us-west-2,linux,database-servers,CC-1003
+cache-host-01,dc-east,us-east-1,linux,cache-servers,CC-1004
+cache-host-02,dc-west,us-west-2,linux,cache-servers,CC-1004
+mq-host-01,dc-east,us-east-1,linux,messaging,CC-1005
+monitor-host-01,dc-east,us-east-1,linux,monitoring,CC-1006

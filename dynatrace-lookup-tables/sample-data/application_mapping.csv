@@ -1,0 +1,11 @@
+app_id,app_name,team_owner,environment,criticality,tier
+APP-001,frontend-portal,platform-team,production,high,1
+APP-002,payment-service,payments-team,production,critical,1
+APP-003,user-auth,security-team,production,critical,1
+APP-004,inventory-api,backend-team,production,high,2
+APP-005,reporting-dashboard,analytics-team,production,medium,2
+APP-006,notification-service,platform-team,production,medium,2
+APP-007,search-service,backend-team,staging,low,3
+APP-008,admin-console,ops-team,production,high,1
+APP-009,data-pipeline,data-team,production,high,2
+APP-010,cdn-proxy,platform-team,production,medium,3

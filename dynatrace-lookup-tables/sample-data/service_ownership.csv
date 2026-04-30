@@ -1,0 +1,11 @@
+service_name,owning_team,slack_channel,pagerduty_policy,sla_tier,documentation_url
+order-service,commerce-team,#commerce-alerts,PD-COMMERCE-001,gold,https://wiki.example.com/order-service
+cart-service,commerce-team,#commerce-alerts,PD-COMMERCE-001,gold,https://wiki.example.com/cart-service
+product-catalog,catalog-team,#catalog-alerts,PD-CATALOG-001,silver,https://wiki.example.com/product-catalog
+user-profile,identity-team,#identity-alerts,PD-IDENTITY-001,gold,https://wiki.example.com/user-profile
+recommendation-engine,ml-team,#ml-alerts,PD-ML-001,bronze,https://wiki.example.com/recommendations
+email-service,comms-team,#comms-alerts,PD-COMMS-001,silver,https://wiki.example.com/email-service
+sms-gateway,comms-team,#comms-alerts,PD-COMMS-001,silver,https://wiki.example.com/sms-gateway
+fraud-detection,security-team,#security-alerts,PD-SECURITY-001,gold,https://wiki.example.com/fraud-detection
+ledger-service,finance-team,#finance-alerts,PD-FINANCE-001,platinum,https://wiki.example.com/ledger-service
+session-store,platform-team,#platform-alerts,PD-PLATFORM-001,gold,https://wiki.example.com/session-store

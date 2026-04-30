@@ -1,0 +1,11 @@
+error_code,error_category,description,severity,action_required,runbook_url
+ERR-1000,authentication,Invalid credentials provided,medium,investigate,https://runbooks.example.com/auth-errors
+ERR-1001,authentication,Session token expired,low,monitor,https://runbooks.example.com/auth-errors
+ERR-1002,authentication,Account locked,high,page_on_call,https://runbooks.example.com/account-locked
+ERR-2000,database,Connection timeout,high,investigate,https://runbooks.example.com/db-connection
+ERR-2001,database,Query timeout,medium,investigate,https://runbooks.example.com/db-query
+ERR-2002,database,Deadlock detected,critical,page_on_call,https://runbooks.example.com/db-deadlock
+ERR-3000,network,DNS resolution failed,high,investigate,https://runbooks.example.com/network
+ERR-3001,network,Connection refused,medium,investigate,https://runbooks.example.com/network
+ERR-4000,business,Insufficient funds,low,monitor,https://runbooks.example.com/business
+ERR-4001,business,Item out of stock,low,monitor,https://runbooks.example.com/inventory
